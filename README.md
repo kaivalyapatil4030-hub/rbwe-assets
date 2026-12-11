@@ -19,3 +19,5 @@ The app downloads a chunk whole, checks the ciphertext sha256, decrypts it, chec
 | `packs/music-part01` | 12192733 | `5227d6808db84d0f6fa6a44d056375018ce50f7d8da3ec9b8d7d7aa42893de1d` |
 
 `index.json` describes the packs and chunks for reference. The app does not read it.
+
+The `content/` folder holds the game data files, encrypted the same way as the packs, with the same key held in the app.
