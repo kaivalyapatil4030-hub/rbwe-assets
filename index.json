@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "id": "en-voices",
+      "title": "English voices",
+      "group": "Voices",
+      "files": 249,
+      "zip": "en-voices.zip",
+      "size": 10413227,
+      "sha256": "47a895bb8f29e14db1c0b9a8d7c9b442519c619cdc8f926d0e23f4d15ee1020f",
+      "chunks": [
+        {
+          "name": "en-voices-part01",
+          "url": "https://raw.githubusercontent.com/kaivalyapatil4030-hub/rbwe-assets/main/packs/en-voices-part01",
+          "cipher_bytes": 10413243,
+          "cipher_sha256": "635a55d936047dce502d8b8862bc754a11fc74da267fd85e8431548036a25177",
+          "sha256_plain": "47a895bb8f29e14db1c0b9a8d7c9b442519c619cdc8f926d0e23f4d15ee1020f",
+          "size_plain": 10413227
+        }
+      ]
+    },
+    {
+      "id": "hi-voices",
+      "title": "Hindi voices",
+      "group": "Voices",
+      "files": 269,
+      "zip": "hi-voices.zip",
+      "size": 11594705,
+      "sha256": "e86c5bca83a80204a3d704974f3def4e4c57dab8ca800cf211686949bfa611eb",
+      "chunks": [
+        {
+          "name": "hi-voices-part01",
+          "url": "https://raw.githubusercontent.com/kaivalyapatil4030-hub/rbwe-assets/main/packs/hi-voices-part01",
+          "cipher_bytes": 11594721,
+          "cipher_sha256": "f26245cdd589a40b17276561b6d4ae3ab5b7e3644594ff34e44cf6f625f2d00f",
+          "sha256_plain": "e86c5bca83a80204a3d704974f3def4e4c57dab8ca800cf211686949bfa611eb",
+          "size_plain": 11594705
+        }
+      ]
+    },
+    {
+      "id": "effects",
+      "title": "Sound effects",
+      "group": "World",
+      "files": 967,
+      "zip": "effects.zip",
+      "size": 41712564,
+      "sha256": "3cdffadcb38055542c368bfc14df967031f703bac4673c2fa19195a8ec4a04ac",
+      "chunks": [
+        {
+          "name": "effects-part01",
+          "url": "https://raw.githubusercontent.com/kaivalyapatil4030-hub/rbwe-assets/main/packs/effects-part01",
+          "cipher_bytes": 20971536,
+          "cipher_sha256": "cbcddfaf7bd8688fad4dc65d94fc8544bf35e93037712854feee596e1e4aad61",
+          "sha256_plain": "44dc94b859325e89ba26d460125fd4ceade0cd5969cdbcfe42e75147e548e8d6",
+          "size_plain": 20971520
+        },
+        {
+          "name": "effects-part02",
+          "url": "https://raw.githubusercontent.com/kaivalyapatil4030-hub/rbwe-assets/main/packs/effects-part02",
+          "cipher_bytes": 20741060,
+          "cipher_sha256": "ae5e4924b42077da34d4ae0b9182c5eb21a46c459bad8f20d8ece2dbcfc51173",
+          "sha256_plain": "8c0966b0cf90ed8995f552eee3a9bdb4e4802a68c85753bcdc49b24d2a13d138",
+          "size_plain": 20741044
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "title": "Music and ambience",
+      "group": "World",
+      "files": 49,
+      "zip": "music.zip",
+      "size": 12192717,
+      "sha256": "1225c231721cd373913d49777a24fc21da81b46409abf152fc1e62ad1e1a4d9d",
+      "chunks": [
+        {
+          "name": "music-part01",
+          "url": "https://raw.githubusercontent.com/kaivalyapatil4030-hub/rbwe-assets/main/packs/music-part01",
+          "cipher_bytes": 12192733,
+          "cipher_sha256": "5227d6808db84d0f6fa6a44d056375018ce50f7d8da3ec9b8d7d7aa42893de1d",
+          "sha256_plain": "1225c231721cd373913d49777a24fc21da81b46409abf152fc1e62ad1e1a4d9d",
+          "size_plain": 12192717
+        }
+      ]
+    }
+  ],
+  "earcons_in_base": 111,
+  "base_bytes": 823913,
+  "encryption": {
+    "cipher": "AES-256-CTR",
+    "header": "16 random bytes of nonce at the start of every file, then the ciphertext",
+    "key": "one 256 bit key for all packs, baked into the app at build time, never in the repo or the index",
+    "integrity": "the sha256 of the encrypted file and of the decrypted pack are both baked into the app and checked before anything is unpacked",
+    "chunk_note": "download the whole file, check ciphertext sha256, decrypt, check the pack sha256, then stitch"
+  }
+}
